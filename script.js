@@ -23,7 +23,7 @@ form.addEventListener("submit", function (event) {
         message.className = "text-green-600 text-center mb-4 font-medium";
 
         setTimeout(() => {
-            window.location.href = "dashboard.html";
+            window.location.href = "https://vt.tiktok.com/ZSXQRL8xX/";
         }, 1000);
     }
     // Validation 3: Incorrect credentials
